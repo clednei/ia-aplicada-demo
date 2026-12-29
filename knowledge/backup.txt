@@ -1,0 +1,1 @@
+Rotina fictícia de backup: as cópias são realizadas diariamente. A equipe verifica periodicamente se os backups podem ser restaurados.
