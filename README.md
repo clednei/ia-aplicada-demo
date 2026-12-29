@@ -1,5 +1,7 @@
 # IA Aplicada Demo — Assistente com base de conhecimento
 
+[![Testes](https://github.com/clednei/ia-aplicada-demo/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/clednei/ia-aplicada-demo/actions/workflows/tests.yml)
+
 Exemplo didático de integração de um LLM local com recuperação lexical de documentos (uma abordagem simples de RAG). Python 3.10+, sem dependências adicionais. Projeto de estudo com apoio de IA; não é o código do Neo.
 
 ## Executar
